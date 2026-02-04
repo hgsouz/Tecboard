@@ -1,0 +1,43 @@
+.cardEvento {
+  display: flex;
+  flex-direction: column;
+
+  max-width: 282px;
+
+  background-color: #212121;
+}
+
+.info {
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tag {
+  max-width: fit-content;
+  padding: 0.5rem;
+  margin: 0;
+
+  font-family: "Orbitron", sans-serif;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 600;
+
+  background-color: #4a4949;
+  border-radius: 4px;
+}
+
+.date {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 120%;
+}
+
+.titulo {
+  font-family: "Orbitron", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 125%;
+  margin: 0;
+}

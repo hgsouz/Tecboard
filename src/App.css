@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background-color: #06151a;
+  color: #ffffff;
+}
+
+header {
+  padding: 2rem;
+
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+
+  text-align: center;
+
+  gap: 1rem;
+
+  & img {
+    margin-top: 1rem;
+  }
+
+  & p {
+    margin-top: 0;
+  }
+}
+
+.banner {
+  background: linear-gradient(180deg, #17e4b9 0%, #091d24 100%);
+  display: flex;
+  justify-content: center;
+
+  & img {
+    max-width: 90%;
+  }
+}
